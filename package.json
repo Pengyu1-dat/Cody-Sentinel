@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-desktop-pet",
+  "version": "0.1.0",
+  "description": "A small Claude Code inspired desktop pet for Windows.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/renderer/renderer.js"
+  },
+  "keywords": [
+    "desktop-pet",
+    "electron",
+    "claude-code"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^43.1.0"
+  }
+}

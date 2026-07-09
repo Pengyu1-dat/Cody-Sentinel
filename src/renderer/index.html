@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Claude Code 桌宠</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="pet" class="pet" aria-label="Claude Code 桌宠">
+      <section id="bubble" class="bubble" aria-live="polite">Codex 待命中。</section>
+
+      <section id="dragSurface" class="stage">
+        <div id="body" class="body idle" title="拖动移动，双击模拟状态">
+          <img id="petSprite" class="pet-sprite" src="../../assets/pet-idle.png" alt="" draggable="false" />
+        </div>
+
+        <aside class="status-card" aria-live="polite">
+          <div class="status-head">
+            <span id="statusDot" class="status-dot"></span>
+            <span id="statusLabel" class="status-label">待命</span>
+          </div>
+          <div id="statusDetail" class="status-detail">等待 Codex 接到任务</div>
+          <div class="meter" aria-hidden="true">
+            <span id="statusBar"></span>
+          </div>
+          <div class="status-foot">
+            <span id="statusTime">刚刚</span>
+            <span id="statusState">待命</span>
+          </div>
+        </aside>
+      </section>
+
+      <nav id="controls" class="controls" aria-label="桌宠控制">
+        <button id="talk" type="button" title="说句话">?</button>
+        <button id="mode" type="button" title="模拟状态">&gt;</button>
+        <button id="top" type="button" title="切换置顶">^</button>
+        <button id="close" type="button" title="退出">x</button>
+      </nav>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
